@@ -4,7 +4,7 @@ Backend-focused engineering student passionate about building reliable and scala
 
 Built **SysMon**, a real-time Linux monitoring tool that collects and analyzes system metrics directly from the `/proc` filesystem. Currently building a **Review Fraud Detection API** using Go and PostgreSQL to explore backend architecture, database design, and fraud detection techniques.
 
-* 🔭 Currently working on: **Review Fraud Detection API**
+* 🔭 Currently working on: **Distributed Task Queue**
 * 🌱 Learning: **Go, PostgreSQL, Docker, and System Design**
 * 💡 Interested in: **Backend Engineering, Distributed Systems, and Infrastructure Software**
 
