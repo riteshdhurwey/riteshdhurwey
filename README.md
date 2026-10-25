@@ -14,22 +14,8 @@ Currently developing a **Scalable E-commerce Platform** using Go microservices, 
 
 ### Tech Stack
 
-**Languages**
-
 <p>
-  <img src="https://skillicons.dev/icons?i=go,cpp,bash" alt="Go, C++, Bash" />
-</p>
-
-**Backend & Databases**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,redis,docker" alt="PostgreSQL, Redis, Docker" />
-</p>
-
-**Tools & Environment**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=linux,git,github,vim,vscode" alt="Linux, Git, GitHub, Vim, VS Code" />
+  <img src="https://skillicons.dev/icons?i=go,cpp,bash,postgres,redis,docker,linux,git,github,vim,vscode" alt="Go, C++, Bash , PostgreSQL, Redis, Docker,Linux, Git, GitHub, Vim, VS Code" />
 </p>
 
 ---
