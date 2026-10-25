@@ -1,31 +1,67 @@
-# Hi 👋 I'm Ritesh Dhurwey
+# Hi, I'm Ritesh Dhurwey
 
-Backend-focused engineering student passionate about building reliable and scalable software. I enjoy working with Go, C++, Linux, and PostgreSQL to develop APIs, backend services, and infrastructure-oriented applications.
+**Backend Developer | Go · C++ · PostgreSQL**
 
-Built **SysMon**, a real-time Linux monitoring tool that collects and analyzes system metrics directly from the `/proc` filesystem. Currently building a **Distributed Task Queue** using Go and PostgreSQL to explore backend architecture, database design, and fraud detection techniques.
+I'm an engineering student focused on building reliable backend systems and understanding how they work under the hood. I enjoy solving problems involving concurrency, database design, and scalable system architecture.
 
-* 🔭 Currently working on: **Distributed Task Queue**
-* 🌱 Learning: **Go, PostgreSQL, Docker, and System Design**
-* 💡 Interested in: **Backend Engineering, Distributed Systems, and Infrastructure Software**
+Currently developing a **Scalable E-commerce Platform** using Go microservices, while strengthening my understanding of distributed systems, backend engineering, and system design.
 
-## 🌐 Socials:
+- 🔭 **Building:** Scalable E-commerce Platform
+- 🛠️ **Projects:** Distributed Task Queue and SysMon
+- 🌱 **Learning:** Go, PostgreSQL, Docker, and System Design
+- 💡 **Interests:** Backend Engineering, Distributed Systems, and Infrastructure Software
+---
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin\&logoColor=white)](https://linkedin.com/in/ritesh-dhurwey-100383216)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail\&logoColor=white)](mailto:dhurweyritesh732@gmail.com)
+### Tech Stack
 
-# 💻 Tech Stack:
+**Languages**
 
-<p align="left">
-  <a href="https://isocpp.org/" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg" alt="C++" width="36" height="36" /></a>
-  <a href="https://go.dev/" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/go-colored.svg" alt="Go" width="36" height="36" /></a>
-  <a href="https://git-scm.com/" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" alt="Git" width="36" height="36" /></a>
-  <a href="https://www.gnu.org/software/bash/" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/gnubash-colored.svg" alt="Bash" width="36" height="36" /></a>
-  <a href="https://code.visualstudio.com/" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" alt="VS Code" width="36" height="36" /></a>
-  <a href="https://www.vim.org/" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/vim-colored.svg" alt="Vim" width="36" height="36" /></a>
-  <a href="https://www.postgresql.org/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="36" height="36" /></a>
-  <a href="https://www.docker.com/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" width="36" height="36" /></a>
-  <a href="https://www.linux.org/" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/linux-colored.svg" alt="Linux" width="36" height="36" /></a>
+<p>
+  <img src="https://skillicons.dev/icons?i=go,cpp,bash" alt="Go, C++, Bash" />
 </p>
+
+**Backend & Databases**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,redis,docker" alt="PostgreSQL, Redis, Docker" />
+</p>
+
+**Tools & Environment**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,git,github,vim,vscode" alt="Linux, Git, GitHub, Vim, VS Code" />
+</p>
+
+---
+
+### Featured Projects
+
+**Scalable E-commerce Platform**
+
+A Go-based microservices project focused on building modular backend services, REST APIs, authentication, and database-backed operations.
+
+**Distributed Task Queue**
+
+A Go-based task processing system exploring concurrent workers, Redis-based queueing, PostgreSQL persistence, retries, and reliable task execution.
+
+**SysMon**
+
+A Linux system monitoring tool built with C++ that reads system metrics directly from `/proc` and provides a real-time terminal interface.
+
+---
+
+### Connect With Me
+
+<p>
+  <a href="https://linkedin.com/in/ritesh-dhurwey-100383216">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:dhurweyritesh732@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
+
+*Always learning by building, testing, and improving real-world software.*
 
 ## 📊 GitHub Stats
 
