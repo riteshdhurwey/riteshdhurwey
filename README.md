@@ -39,9 +39,6 @@ A Linux system monitoring tool built with C++ that reads system metrics directly
 ### Connect With Me
 
 <p>
-  <a href="https://linkedin.com/in/ritesh-dhurwey-100383216">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
   <a href="mailto:dhurweyritesh732@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
